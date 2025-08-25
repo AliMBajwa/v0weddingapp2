@@ -1,0 +1,17 @@
+{
+  "code_actions": {
+    "disabled_rules": []
+  },
+  "files": {
+    "exclude": [
+      "**/.git/**",
+      "**/node_modules/**",
+      "**/.DS_Store/**"
+    ]
+  },
+  "terminal": {
+    "integrated": {
+      "shell": "powershell"
+    }
+  }
+}
